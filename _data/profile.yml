@@ -1,0 +1,118 @@
+name: "Diego González"
+title: "Desarrollador Full Stack & Data Scientist"
+description: "Apasionado por la tecnología y la innovación, especializado en desarrollo web moderno y ciencia de datos. Creo soluciones inteligentes que combinan diseño elegante con funcionalidad robusta."
+email: "diego@example.com"
+phone: "+1 (555) 123-4567"
+location: "Ciudad, País"
+
+# Social media links
+social:
+  github: "https://github.com/dgonzalez15"
+  linkedin: "https://linkedin.com/in/diego-gonzalez"
+  twitter: "https://twitter.com/diego_gonzalez"
+  email: "mailto:diego@example.com"
+
+# About section
+about:
+  summary: |
+    Soy un desarrollador Full Stack y Data Scientist con más de 3 años de experiencia en la creación de aplicaciones web modernas y soluciones de inteligencia artificial. 
+    
+    Me especializo en tecnologías como JavaScript, Python, React, Node.js y Machine Learning. Mi pasión por la tecnología me impulsa a estar siempre aprendiendo y explorando nuevas herramientas y metodologías.
+    
+    Creo en el poder de la tecnología para resolver problemas reales y mejorar la vida de las personas. Cada proyecto es una oportunidad para innovar y crear algo extraordinario.
+  
+  highlights:
+    - "3+ años de experiencia en desarrollo web"
+    - "Especialista en JavaScript y Python"
+    - "Experiencia en Machine Learning y AI"
+    - "Metodologías ágiles y trabajo en equipo"
+    - "Enfoque en UX/UI y accesibilidad"
+
+# Skills
+skills:
+  frontend:
+    - name: "JavaScript/TypeScript"
+      icon: "fab fa-js-square"
+      level: 90
+    - name: "React/Next.js"
+      icon: "fab fa-react"
+      level: 85
+    - name: "Vue.js"
+      icon: "fab fa-vuejs"
+      level: 80
+    - name: "HTML5/CSS3"
+      icon: "fab fa-html5"
+      level: 95
+    - name: "Sass/Tailwind"
+      icon: "fas fa-paint-brush"
+      level: 88
+  
+  backend:
+    - name: "Node.js"
+      icon: "fab fa-node-js"
+      level: 85
+    - name: "Python"
+      icon: "fab fa-python"
+      level: 90
+    - name: "PHP"
+      icon: "fab fa-php"
+      level: 75
+    - name: "MySQL/MongoDB"
+      icon: "fas fa-database"
+      level: 85
+    - name: "REST APIs"
+      icon: "fas fa-server"
+      level: 88
+  
+  tools:
+    - name: "Git/GitHub"
+      icon: "fab fa-git-alt"
+      level: 90
+    - name: "Docker"
+      icon: "fab fa-docker"
+      level: 80
+    - name: "AWS/Cloud"
+      icon: "fab fa-aws"
+      level: 75
+    - name: "Figma/Design"
+      icon: "fab fa-figma"
+      level: 85
+    - name: "TensorFlow"
+      icon: "fas fa-brain"
+      level: 80
+
+# Experience
+experience:
+  - position: "Full Stack Developer"
+    company: "Tech Solutions Inc."
+    location: "Remoto"
+    duration: "2022 - Presente"
+    description: "Desarrollo de aplicaciones web modernas usando React, Node.js y bases de datos NoSQL. Liderazgo de proyectos y mentoreo de desarrolladores junior."
+    achievements:
+      - "Mejoré el rendimiento de la aplicación principal en un 40%"
+      - "Implementé sistema de autenticación y autorización"
+      - "Migré aplicaciones legacy a arquitectura moderna"
+  
+  - position: "Data Scientist"
+    company: "AI Analytics Lab"
+    location: "Ciudad, País"
+    duration: "2021 - 2022"
+    description: "Análisis de datos masivos y desarrollo de modelos de machine learning para predicción de tendencias y automatización de procesos."
+    achievements:
+      - "Desarrollé modelos de ML que mejoraron la precisión en un 25%"
+      - "Automaticé procesos de análisis de datos"
+      - "Creé dashboards interactivos para visualización de datos"
+
+# Education
+education:
+  - degree: "Ingeniería en Sistemas Computacionales"
+    institution: "Universidad Tecnológica"
+    location: "Ciudad, País"
+    year: "2018 - 2022"
+    gpa: "3.8/4.0"
+    description: "Enfoque en desarrollo de software, algoritmos y estructuras de datos, bases de datos y sistemas distribuidos."
+  
+  - degree: "Certificación en Data Science"
+    institution: "DataCamp/Coursera"
+    year: "2021"
+    description: "Especialización en Python para análisis de datos, machine learning y visualización de datos."

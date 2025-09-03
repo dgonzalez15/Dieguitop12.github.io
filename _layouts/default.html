@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title | default: site.github.repository_name }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | default: site.github.project_tagline }}">
+  
+  <!-- SEO -->
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:type" content="website">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+  
+  <!-- Unicode symbols for icons -->
+  <style>
+    .icon { display: inline-block; font-style: normal; }
+    .icon-user::before { content: "👤"; }
+    .icon-star::before { content: "⭐"; }
+    .icon-code::before { content: "💻"; }
+    .icon-database::before { content: "🗄️"; }
+    .icon-tools::before { content: "🔧"; }
+    .icon-envelope::before { content: "✉️"; }
+    .icon-phone::before { content: "📞"; }
+    .icon-location::before { content: "📍"; }
+    .icon-github::before { content: "📱"; }
+    .icon-linkedin::before { content: "💼"; }
+    .icon-twitter::before { content: "🐦"; }
+    .icon-external::before { content: "🔗"; }
+    .icon-robot::before { content: "🤖"; }
+    .icon-brain::before { content: "🧠"; }
+    .icon-play::before { content: "▶️"; }
+    .icon-arrow-up::before { content: "⬆️"; }
+    .icon-paper-plane::before { content: "📧"; }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#home">Diego González</a>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Inicio</a></li>
+        <li><a href="#about" class="nav-link">Acerca de</a></li>
+        <li><a href="#skills" class="nav-link">Habilidades</a></li>
+        <li><a href="#projects" class="nav-link">Proyectos</a></li>
+        <li><a href="#contact" class="nav-link">Contacto</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    {{ content }}
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Diego González</h4>
+          <p>Desarrollador Full Stack & Data Scientist</p>
+        </div>
+        <div class="footer-section">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="#about">Acerca de</a></li>
+            <li><a href="#skills">Habilidades</a></li>
+            <li><a href="#projects">Proyectos</a></li>
+            <li><a href="#contact">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Sígueme</h4>
+          <div class="social-links">
+            <a href="#" aria-label="LinkedIn"><span class="icon icon-linkedin"></span></a>
+            <a href="#" aria-label="GitHub"><span class="icon icon-github"></span></a>
+            <a href="#" aria-label="Twitter"><span class="icon icon-twitter"></span></a>
+            <a href="#" aria-label="Email"><span class="icon icon-envelope"></span></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; {{ site.time | date: '%Y' }} Diego González. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</body>
+</html>

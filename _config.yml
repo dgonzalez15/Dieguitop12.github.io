@@ -1,1 +1,54 @@
 theme: jekyll-theme-midnight
+
+# Site settings
+title: "Diego González - Desarrollador Full Stack & Data Scientist"
+description: "Portfolio profesional de Diego González, especialista en desarrollo web moderno y ciencia de datos."
+url: "https://dgonzalez15.github.io"
+baseurl: "/Dieguitop12.github.io"
+
+# Author information
+author:
+  name: "Diego González"
+  email: "diego@example.com"
+
+# SEO settings
+lang: es
+timezone: America/Mexico_City
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /:title/
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Collections
+collections:
+  projects:
+    output: false
+
+# Sass configuration
+sass:
+  sass_dir: assets/css
+  style: compressed
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .bundle
+  - .sass-cache
+  - .jekyll-cache
+  - .git
+  - .github
+  - README.md
+
+# Include files
+include:
+  - _pages

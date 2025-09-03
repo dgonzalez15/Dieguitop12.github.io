@@ -1,0 +1,91 @@
+- name: "E-commerce Platform"
+  description: "Plataforma de comercio electrónico completa con carrito de compras, sistema de pagos y panel de administración. Desarrollada con React, Node.js y MongoDB."
+  image: "/assets/images/ecommerce.jpg"
+  technologies: ["React", "Node.js", "MongoDB", "Stripe", "JWT"]
+  features:
+    - "Carrito de compras inteligente"
+    - "Sistema de pagos seguro"
+    - "Panel de administración"
+    - "Responsive design"
+    - "SEO optimizado"
+  github: "https://github.com/dgonzalez15/ecommerce-platform"
+  demo: "https://ecommerce-demo.example.com"
+  status: "Completado"
+  year: "2023"
+
+- name: "Chatbot Inteligente"
+  description: "Chatbot conversacional integrado con Dialogflow y machine learning para proporcionar respuestas inteligentes y soporte al cliente 24/7."
+  image: "/assets/images/chatbot.jpg"
+  technologies: ["Dialogflow", "JavaScript", "Python", "NLP", "Firebase"]
+  features:
+    - "Procesamiento de lenguaje natural"
+    - "Respuestas contextuales"
+    - "Integración con múltiples plataformas"
+    - "Análisis de sentimientos"
+    - "Panel de métricas"
+  github: "https://github.com/dgonzalez15/intelligent-chatbot"
+  demo: "#projects"
+  status: "En desarrollo"
+  year: "2023"
+  highlight: true
+
+- name: "Clasificador de Imágenes ML"
+  description: "Modelo de machine learning para clasificación de imágenes usando TensorFlow y Teachable Machine, integrado en una aplicación web interactiva."
+  image: "/assets/images/ml-classifier.jpg"
+  technologies: ["TensorFlow", "JavaScript", "Python", "Computer Vision", "Web APIs"]
+  features:
+    - "Clasificación en tiempo real"
+    - "Interfaz web intuitiva"
+    - "Múltiples categorías"
+    - "Precisión del 95%"
+    - "Funcionamiento offline"
+  github: "https://github.com/dgonzalez15/ml-image-classifier"
+  demo: "#projects"
+  status: "Completado"
+  year: "2023"
+  highlight: true
+
+- name: "Dashboard Analytics"
+  description: "Dashboard interactivo para análisis de datos con visualizaciones dinámicas, filtros avanzados y exportación de reportes."
+  image: "/assets/images/dashboard.jpg"
+  technologies: ["Vue.js", "D3.js", "Python", "FastAPI", "PostgreSQL"]
+  features:
+    - "Visualizaciones interactivas"
+    - "Filtros dinámicos"
+    - "Exportación de datos"
+    - "Actualización en tiempo real"
+    - "Múltiples formatos de gráficos"
+  github: "https://github.com/dgonzalez15/analytics-dashboard"
+  demo: "https://dashboard-demo.example.com"
+  status: "Completado"
+  year: "2022"
+
+- name: "API REST Escalable"
+  description: "API RESTful robusta y escalable con autenticación JWT, documentación Swagger y despliegue en contenedores Docker."
+  image: "/assets/images/api.jpg"
+  technologies: ["Node.js", "Express", "MongoDB", "Docker", "JWT", "Swagger"]
+  features:
+    - "Autenticación JWT"
+    - "Documentación Swagger"
+    - "Rate limiting"
+    - "Logging avanzado"
+    - "Contenedores Docker"
+  github: "https://github.com/dgonzalez15/scalable-api"
+  demo: "https://api-demo.example.com/docs"
+  status: "Completado"
+  year: "2022"
+
+- name: "Portfolio Personal"
+  description: "Sitio web personal construido con Jekyll, diseño responsive y optimizado para SEO. Incluye integración con GitHub Pages y CI/CD."
+  image: "/assets/images/portfolio.jpg"
+  technologies: ["Jekyll", "SCSS", "JavaScript", "GitHub Pages", "CI/CD"]
+  features:
+    - "Diseño responsive"
+    - "Optimización SEO"
+    - "Carga rápida"
+    - "Accesibilidad web"
+    - "Integración continua"
+  github: "https://github.com/dgonzalez15/Dieguitop12.github.io"
+  demo: "/"
+  status: "En desarrollo"
+  year: "2023"
